@@ -1,0 +1,28 @@
+:root{--top:#053522;--top2:#126442;--canvas:#f5efe0;--card:#fffaf0;--ink:#17251a;--muted:#555d45;--brand:#15512f;--line:#d8c9a4;--gold:#d8a337}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans Thai",Roboto,sans-serif}
+header{background:linear-gradient(160deg,var(--top),var(--top2));color:#fff;padding:20px}
+header .bar{max-width:760px;margin:0 auto;display:flex;align-items:center;gap:12px}
+header a{color:#fff;text-decoration:none;font-weight:700;font-size:20px;display:flex;align-items:center;gap:10px}
+header img{width:40px;height:40px;border-radius:10px}
+nav{margin-left:auto;display:flex;gap:16px;font-size:15px}
+nav a{font-weight:500;font-size:15px;opacity:.9}
+main{max-width:760px;margin:0 auto;padding:28px 20px 48px}
+h1{color:var(--brand);font-size:30px;line-height:1.25;margin:0 0 8px}
+h2{color:var(--brand);font-size:21px;margin:32px 0 8px;padding-top:8px;border-top:1px solid var(--line)}
+a{color:var(--brand)}
+.meta{color:var(--muted);font-size:15px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#efe8d5}
+.hero{text-align:center;padding:24px 0 8px}
+.hero img{width:160px;height:160px;border-radius:36px;box-shadow:0 8px 24px rgba(5,53,34,.25)}
+.hero p{font-size:19px;color:var(--muted);margin:8px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:14px;margin:28px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 4px;font-size:17px;color:var(--brand)}
+.card p{margin:0;font-size:15px;color:var(--muted)}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center;padding:20px}
+footer a{margin:0 8px}
+img{max-width:100%}
+@media (max-width:560px){body{font-size:16px}table{display:block;overflow-x:auto}header .bar{flex-wrap:wrap}nav{gap:12px}}
